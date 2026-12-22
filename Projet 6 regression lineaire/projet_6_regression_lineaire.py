@@ -44,12 +44,4 @@ plt.savefig("regression_lineaire.png")
 plt.show()
 
 
-#   Le signe donne le sens (+ ou -).
-# - R² (entre 0 et 1) : part de la variation de y expliquée par x.
-#   Proche de 0 = peu expliquée. R² = corrélation au carré (régression simple).
-# - p-value : si < 0,05 → significatif à 5 % ; sinon on ne peut pas conclure
-#   que la relation n'est pas due au hasard.
-# - Corrélation ≠ causalité.
-
-
 
