@@ -17,7 +17,7 @@ Régression linéaire simple (`statsmodels`) avec :
 | p-value | 0,23 |
 | Nombre d'observations | 35 |
 
-![Régression](regression.png)
+![Régression](regression_lineaire.png)
 
 ## Conclusion
 - Sur le graphique, les points sont dispersés même avec des années de même niveau d'inflation, donc l'inflation est un mauvais indice pour deviner la variation annuelle du PIB/habitant (R² = 0,044).
